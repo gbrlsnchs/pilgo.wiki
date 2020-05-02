@@ -1,3 +1,8 @@
+1. [Concept](#concept)
+2. [Examples](#examples)
+    1. [`show` and `config`](#show-and-config)
+    2. [`check` and `link`](#check-and-link)
+
 # Concept
 Tags are used to conditionally parse targets by following these rules:
 - A target can have zero or more tags
