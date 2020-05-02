@@ -4,7 +4,8 @@ Tags are used to conditionally parse targets by following these rules:
 - A target with no tags will always be parsed
 - A target with one or more tags will only be parsed if any of its tags is passed to the parsing command
 
-Example:
+# Examples
+## `show` and `config`
 ```console
 $ ls
 tagged untagged pilgo.yml
@@ -22,7 +23,7 @@ $ plg show -tags test
 └── untagged <- /home/me/.config/untagged
 ```
 
-Same applies when linking:
+## `check` and `link`
 ```console
 $ ls
 tagged untagged pilgo.yml
